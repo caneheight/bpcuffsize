@@ -1,0 +1,14 @@
+{
+  "name": "bpcuffsize",
+  "version": "1.0.0",
+  "description": "Clinical AHA upper-arm blood pressure cuff size calculator and independent home monitor fit guide for seniors and caregivers.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

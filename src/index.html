@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blood Pressure Cuff Size Calculator — AHA Arm Fit Guide &amp; Monitor Reviews</title>
+    <meta
+      name="description"
+      content="Large-print American Heart Association (AHA) upper-arm blood pressure cuff size calculator and independent review guide. Avoid +10 to +20 mmHg cuff-size error and compare validated Omron and Welch Allyn monitors."
+    />
+    <link rel="canonical" href="https://bpcuffsize.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="theme-color" content="#9f1d2c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Blood Pressure Cuff Size Calculator — AHA Arm Fit &amp; Monitor Reviews" />
+    <meta
+      property="og:description"
+      content="Find your exact AHA blood pressure cuff category (Small, Standard, Wide-Range/Large, Extra-Large) and compare clinically validated upper-arm monitors."
+    />
+    <meta property="og:url" content="https://bpcuffsize.github.io/" />
+    <meta property="og:image" content="https://bpcuffsize.github.io/og-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://bpcuffsize.github.io/og-card.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Blood Pressure Cuff Size Calculator",
+            "url": "https://bpcuffsize.github.io/",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "Any",
+            "isAccessibleForFree": true,
+            "description": "Large-print American Heart Association (AHA) upper-arm blood pressure cuff sizing calculator and validated home monitor comparison guide."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I measure my upper arm for a blood pressure cuff?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Relax your bare arm at your side, locate the midpoint halfway between the tip of your shoulder (acromion) and the crease of your elbow (olecranon), and wrap a flexible tailor tape snugly around that midpoint without pinching the skin."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens if a blood pressure cuff is too small or too large?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A blood pressure cuff that is too small for your upper arm falsely inflates systolic readings by +10 to +20 mmHg (and up to +25 mmHg on extra-large arms), while an oversized cuff on a petite arm can falsely lower systolic readings by 5 to 10 mmHg."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the AHA 80% cuff bladder rule?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "American Heart Association guidelines state that the inflatable rubber bladder inside the cuff should encircle at least 80% of the upper arm circumference and have a width equal to roughly 40% of the arm circumference."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which cuff style is easiest to wrap one-handed with arthritis?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A rigid pre-formed cuff (such as Omron's Easy-Wrap ComFit cuff on the 10 Series BP7450) slips over the upper arm in one motion without threading a floppy fabric strap through a metal D-ring, making it far easier for seniors with hand arthritis."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "VideoObject",
+            "name": "How to Find the Correct Size Blood Pressure Cuff",
+            "description": "Official step-by-step demonstration by OMRON Healthcare US showing how to measure mid-upper arm circumference and match cuff sizing.",
+            "author": {
+              "@type": "Organization",
+              "name": "OMRON Healthcare US"
+            },
+            "thumbnailUrl": "https://i.ytimg.com/vi/-BCDM4i3Cho/hqdefault.jpg",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/-BCDM4i3Cho",
+            "uploadDate": "2020-01-01"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "How To Measure Blood Pressure At Home — Most People Get It Wrong",
+            "description": "Cardiologist Dr. Mike MacDonald explains proper home blood pressure cuff placement, heart-level arm support, rest time, and avoiding cuff-sizing errors.",
+            "author": {
+              "@type": "Person",
+              "name": "Dr Mike MacDonald Cardiologist"
+            },
+            "thumbnailUrl": "https://i.ytimg.com/vi/cNuAnx7UuHA/hqdefault.jpg",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/cNuAnx7UuHA",
+            "uploadDate": "2021-01-01"
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="clinical-hdr">
+      <div class="container hdr-flex">
+        <div>
+          <span class="clinical-badge">AHA CLINICAL SIZING GUIDE // LARGE-PRINT AAA</span>
+          <h1>Blood Pressure Cuff Size Calculator</h1>
+          <p class="subtitle">
+            Match your mid-upper arm circumference to the right AHA cuff category, avoid +10 to +20 mmHg sizing errors, and compare clinically validated home monitors.
+          </p>
+        </div>
+        <div class="hdr-actions no-print">
+          <button id="copy-link-btn" type="button" class="btn-large secondary">Copy Sizing Link</button>
+          <button id="print-btn" type="button" class="btn-large secondary">Print Sizing Card</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="disclosure-banner" aria-label="Affiliate disclosure">
+        <strong>Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.
+        Cuff categories follow American Heart Association (AHA) clinical measurement standards; product links open live Amazon listings.
+      </section>
+
+      <section class="result-cards" aria-label="AHA cuff sizing summary" aria-live="polite">
+        <div class="stat-card">
+          <span class="stat-label">AHA CUFF CATEGORY</span>
+          <strong class="stat-num" id="out-category">Large / Wide-Range</strong>
+          <span class="stat-sub" id="out-category-range">Wide-Range / Large Adult (32–42 cm)</span>
+        </div>
+        <div class="stat-card navy-top">
+          <span class="stat-label">MID-UPPER ARM SIZE</span>
+          <strong class="stat-num" id="out-arm-dual">13.0" · 33.0 cm</strong>
+          <span class="stat-sub" id="out-bladder">AHA 80% bladder ≥ 26.4 cm long</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">SIZING ERROR AVOIDED</span>
+          <strong class="stat-num" id="out-error">+10 to +20 mmHg</strong>
+          <span class="stat-sub" id="out-error-note">Prevents undersized-cuff systolic inflation</span>
+        </div>
+        <div class="stat-card navy-top">
+          <span class="stat-label">CUFF WRAP STYLE</span>
+          <strong class="stat-num" id="out-style">Wide D-Ring / Rigid</strong>
+          <span class="stat-sub" id="out-style-note">Easy-Wrap ComFit recommended for arthritis</span>
+        </div>
+      </section>
+
+      <div class="calc-grid">
+        <section class="panel" aria-labelledby="inputs-heading">
+          <h2 id="inputs-heading">1. Arm &amp; Household Measurements</h2>
+
+          <div class="field-group">
+            <label for="in-arm">
+              Mid-Upper Arm Circumference
+              <span id="arm-convert-badge" class="hint-inline">33.0 cm</span>
+            </label>
+            <div class="input-with-unit">
+              <input
+                id="in-arm"
+                type="number"
+                min="6"
+                max="22"
+                step="0.5"
+                value="13.0"
+                inputmode="decimal"
+              />
+              <div class="unit-toggle" role="group" aria-label="Measurement unit">
+                <button type="button" class="unit-btn" id="unit-in" data-unit="in" aria-pressed="true">in</button>
+                <button type="button" class="unit-btn" id="unit-cm" data-unit="cm" aria-pressed="false">cm</button>
+              </div>
+            </div>
+            <span class="hint">
+              Measure halfway between the bony point of the shoulder and the bend of the elbow on a bare, relaxed arm.
+            </span>
+          </div>
+
+          <div class="two-col">
+            <div class="field-group">
+              <label for="in-users">Users Sharing Device</label>
+              <select id="in-users">
+                <option value="1" selected>1 User (Individual Tracking)</option>
+                <option value="2">2 Users (Couple / Separate Profiles)</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="in-dexterity">Self-Wrapping Dexterity</label>
+              <select id="in-dexterity">
+                <option value="standard" selected>Standard (Flexible D-Ring OK)</option>
+                <option value="arthritis-preformed">Arthritis / One-Handed (Pre-Formed Cuff)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="in-feature">Priority Monitor Feature</label>
+            <select id="in-feature">
+              <option value="validated-simple" selected>Clinically Validated &amp; Large Simple Display</option>
+              <option value="bluetooth-caregiver">Bluetooth App Sync &amp; Caregiver Sharing</option>
+              <option value="afib-irregular">AFib / Irregular Heartbeat &amp; Dual-Screen Trends</option>
+              <option value="one-piece-tubeless">Compact &amp; Travel-Friendly Footprint</option>
+            </select>
+            <span class="hint">
+              We score every monitor live against your arm circumference first, then check memory, Bluetooth, and arthritis wrap comfort.
+            </span>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="diagram-heading">
+          <h2 id="diagram-heading">2. AHA 80% Bladder &amp; Heart-Level Diagram</h2>
+          <div id="arm-svg-wrap" class="svg-frame"></div>
+          <p class="clinical-tip" id="clinical-tip" aria-live="polite"></p>
+          <div class="troubleshoot-box">
+            <strong>5-Minute Accurate Reading Protocol (AHA):</strong>
+            <ul>
+              <li>Rest seated quietly for 5 minutes with back supported and both feet flat (legs uncrossed).</li>
+              <li>Place bare upper arm on a table at <strong>heart level</strong>; leave 2 fingertips of snugness under the cuff edge.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="compare-heading">
+        <div class="panel-head">
+          <h2 id="compare-heading">3. Side-by-Side Monitor &amp; Cuff Specs Comparison</h2>
+          <span class="hint">Fit verdicts update live from your arm circumference and preferences</span>
+        </div>
+        <div class="table-scroll">
+          <table class="specs-table" aria-label="Blood pressure monitor and replacement cuff specifications">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Fit Verdict</th>
+                <th>Arm Range</th>
+                <th>Cuff Style</th>
+                <th>Users / Memory</th>
+                <th>Bluetooth</th>
+                <th>Best For</th>
+                <th class="no-print">Link</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="reviews-heading">
+        <div class="panel-head">
+          <h2 id="reviews-heading">4. In-Depth Monitor &amp; Replacement Cuff Reviews</h2>
+          <span class="hint">Ranked by exact cuff compatibility, dexterity comfort, and household fit</span>
+        </div>
+        <div id="review-cards" class="review-cards"></div>
+      </section>
+
+      <section class="panel media-panel no-print" aria-labelledby="visual-heading">
+        <div class="panel-head">
+          <h2 id="visual-heading">5. Visual Measuring Guide &amp; Cardiologist Videos</h2>
+          <span class="hint">Confirm midpoint tape placement and proper seated arm posture</span>
+        </div>
+
+        <div class="media-grid">
+          <figure class="media-card">
+            <img
+              src="./images/upper-arm-cuff-fit.png"
+              alt="Proper upper-arm blood pressure cuff placement resting at heart level on a table with seated upright posture"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Heart-Level Placement:</strong> Position the lower edge of the cuff 1 inch above the elbow crease with the arm supported at heart height.
+            </figcaption>
+          </figure>
+          <figure class="media-card">
+            <img
+              src="./images/cuff-tape-measure.png"
+              alt="Flexible measuring tape wrapped around the midpoint of a bare upper arm between shoulder and elbow"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Midpoint Tape Check:</strong> Measure on bare skin midway between the shoulder bone and elbow bend—never over a sweater or rolled sleeve.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="media-grid" style="margin-top: 18px">
+          <div class="video-card">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="-BCDM4i3Cho"
+              data-yt-title="How to Find the Correct Size Blood Pressure Cuff"
+              aria-label="Play video: How to Find the Correct Size Blood Pressure Cuff by OMRON Healthcare US"
+            >
+              <img
+                src="https://i.ytimg.com/vi/-BCDM4i3Cho/hqdefault.jpg"
+                alt="Video thumbnail: How to Find the Correct Size Blood Pressure Cuff"
+                loading="lazy"
+              />
+              <span class="play-pill">▶ Play Cuff Sizing Video</span>
+            </button>
+            <div class="video-meta">
+              <strong>How to Find the Correct Size Blood Pressure Cuff</strong>
+              <span class="hint">OMRON Healthcare US · Click to load privacy-enhanced YouTube embed</span>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="cNuAnx7UuHA"
+              data-yt-title="How To Measure Blood Pressure At Home — Most People Get It Wrong"
+              aria-label="Play video: How To Measure Blood Pressure At Home by Dr Mike MacDonald Cardiologist"
+            >
+              <img
+                src="https://i.ytimg.com/vi/cNuAnx7UuHA/hqdefault.jpg"
+                alt="Video thumbnail: How To Measure Blood Pressure At Home"
+                loading="lazy"
+              />
+              <span class="play-pill">▶ Play Cardiologist Guide</span>
+            </button>
+            <div class="video-meta">
+              <strong>How To Measure Blood Pressure At Home — Most People Get It Wrong</strong>
+              <span class="hint">Dr Mike MacDonald Cardiologist · Click to load privacy-enhanced YouTube embed</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel faq-panel no-print" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <details class="faq-item" open>
+          <summary>How do I measure my upper arm for a blood pressure cuff?</summary>
+          <p>
+            Sit or stand with your bare arm hanging loosely at your side. Find the midpoint halfway between the bony top of your shoulder (acromion) and the crease of your elbow (olecranon), then wrap a flexible sewing tape snugly around that midpoint without digging into the skin.
+          </p>
+        </details>
+        <details class="faq-item" open>
+          <summary>What happens if a blood pressure cuff is too small or too large?</summary>
+          <p>
+            Clinical trials published in JAMA and AHA guidelines show that using a cuff that is too small inflates systolic blood pressure by +10 to +20 mmHg (and up to +25 mmHg on extra-large arms), leading to unnecessary medication escalation. Conversely, a cuff that is too large on a petite arm underestimates systolic pressure by 5 to 10 mmHg.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>What is the AHA 80% cuff bladder rule?</summary>
+          <p>
+            The inflatable rubber bladder inside the fabric sleeve—not the full Velcro outer wrap—should encircle at least 80% of your arm circumference, with a bladder width equal to about 40% of your circumference. Wide-range cuffs (9"–17") use engineered bladders validated across both Standard and Large adult arms.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Which cuff style is easiest to put on one-handed with arthritis?</summary>
+          <p>
+            Pre-formed rigid cuffs (such as the Omron Easy-Wrap ComFit cuff included with the 10 Series BP7450) keep their cylindrical shape so you can slide your arm straight in and press the hook-and-loop tab shut with one hand—no awkward threading through a narrow metal D-ring.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="clinical-ftr">
+      <div class="container ftr-row">
+        <span>bpcuffsize · MIT Open Source · Educational AHA Cuff Sizing Reference (consult your physician for diagnosis)</span>
+        <span>As an Amazon Associate I earn from qualifying purchases.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

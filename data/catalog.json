@@ -1,0 +1,207 @@
+[
+  {
+    "id": "omron-platinum-bp5450",
+    "name": "Omron Platinum Upper Arm Monitor (BP5450)",
+    "shortName": "Omron Platinum BP5450",
+    "bestFor": "2-User Households & Caregiver Sync",
+    "minArmIn": 9.0,
+    "maxArmIn": 17.0,
+    "cuffRangeLabel": "9\"–17\" (22–42 cm)",
+    "cuffType": "d-ring",
+    "cuffStyleLabel": "Wide-Range D-Ring",
+    "users": 2,
+    "memoryLabel": "2 Users · 200 Readings",
+    "bluetooth": true,
+    "validateBp": true,
+    "display": "Dual Backlit High-Contrast LCD",
+    "isReplacementCuff": false,
+    "features": ["validated-simple", "bluetooth-caregiver", "afib-irregular"],
+    "searchQuery": "Omron Platinum Upper Arm Blood Pressure Monitor BP5450",
+    "summary": "Clinical-grade dual-user upper-arm monitor listed on ValidateBP.org. Its side-by-side backlit screen compares your live reading against your previous measurement, detects irregular heartbeats, and syncs automatically to the Omron Connect app for caregivers.",
+    "pros": [
+      "ValidateBP.org clinically validated with wide 9\"–17\" D-ring cuff",
+      "Dual backlit screen displays current and prior readings side by side",
+      "Two dedicated user profiles (100 readings each) plus AC adapter included"
+    ],
+    "cons": [
+      "Soft fabric D-ring cuff can take practice to wrap one-handed",
+      "Larger tabletop body than bare-bones travel monitors"
+    ]
+  },
+  {
+    "id": "omron-10-series-bp7450",
+    "name": "Omron 10 Series Wireless Upper Arm Monitor (BP7450)",
+    "shortName": "Omron 10 Series BP7450",
+    "bestFor": "Arthritis & One-Handed Pre-Formed Cuff",
+    "minArmIn": 9.0,
+    "maxArmIn": 17.0,
+    "cuffRangeLabel": "9\"–17\" (22–42 cm)",
+    "cuffType": "preformed",
+    "cuffStyleLabel": "Pre-Formed Easy-Wrap ComFit",
+    "users": 2,
+    "memoryLabel": "2 Users · 200 Readings",
+    "bluetooth": true,
+    "validateBp": true,
+    "display": "Dual-Display Backlit LCD",
+    "isReplacementCuff": false,
+    "features": ["validated-simple", "bluetooth-caregiver", "afib-irregular"],
+    "searchQuery": "Omron 10 Series Wireless Upper Arm Blood Pressure Monitor BP7450",
+    "summary": "Standout choice for seniors with arthritis or limited grip strength. The rigid Easy-Wrap ComFit pre-formed cuff slips over the arm in one motion and inflates around the full 360-degree circumference to reduce placement errors, paired with TruRead 3-reading averaging.",
+    "pros": [
+      "Pre-formed rigid ComFit cuff wraps effortlessly with one hand",
+      "360-degree internal sensing reduces misalignment errors on large arms",
+      "Dual-user memory, Bluetooth app sync, and automatic 3-reading TruRead average"
+    ],
+    "cons": [
+      "Pre-formed cuff cylinder takes more suitcase space than flat fabric cuffs",
+      "Fixed 9\"–17\" range cannot stretch to extra-large arms over 17\""
+    ]
+  },
+  {
+    "id": "omron-silver-bp5250",
+    "name": "Omron Silver Upper Arm Monitor (BP5250)",
+    "shortName": "Omron Silver BP5250",
+    "bestFor": "Single-User Bluetooth App Tracking",
+    "minArmIn": 9.0,
+    "maxArmIn": 17.0,
+    "cuffRangeLabel": "9\"–17\" (22–42 cm)",
+    "cuffType": "d-ring",
+    "cuffStyleLabel": "Wide-Range D-Ring",
+    "users": 1,
+    "memoryLabel": "1 User · 80 Readings",
+    "bluetooth": true,
+    "validateBp": true,
+    "display": "Large Clear LCD",
+    "isReplacementCuff": false,
+    "features": ["validated-simple", "bluetooth-caregiver"],
+    "searchQuery": "Omron Silver Upper Arm Blood Pressure Monitor BP5250",
+    "summary": "A streamlined single-user Bluetooth monitor built around the same clinically validated 9\"–17\" wide-range cuff as Omron's flagship models. Ideal for one person who wants automatic smartphone logs to email to a doctor without extra multi-user switches.",
+    "pros": [
+      "Clinically validated wide-range 9\"–17\" D-ring cuff included",
+      "Bluetooth syncs unlimited historical trends to smartphone app",
+      "Uncluttered single-user controls reduce accidental profile mix-ups"
+    ],
+    "cons": [
+      "Only 1 onboard user profile — not ideal for couples sharing one device",
+      "No screen backlight for dim early-morning bedroom readings"
+    ]
+  },
+  {
+    "id": "omron-3-series-bp7100",
+    "name": "Omron 3 Series Upper Arm Monitor (BP7100)",
+    "shortName": "Omron 3 Series BP7100",
+    "bestFor": "Simple 1-Button Senior Operation",
+    "minArmIn": 9.0,
+    "maxArmIn": 17.0,
+    "cuffRangeLabel": "9\"–17\" (22–42 cm)",
+    "cuffType": "d-ring",
+    "cuffStyleLabel": "Wide-Range D-Ring",
+    "users": 1,
+    "memoryLabel": "1 User · 14 Readings",
+    "bluetooth": false,
+    "validateBp": true,
+    "display": "Large 1-Button LCD",
+    "isReplacementCuff": false,
+    "features": ["validated-simple", "one-piece-tubeless"],
+    "searchQuery": "Omron 3 Series Upper Arm Blood Pressure Monitor BP7100",
+    "summary": "A no-nonsense, battery-powered upper-arm monitor with a single large Start/Stop button and zero smartphone setup. Its compact chassis packs easily for trips while still delivering clinically validated 9\"–17\" wide-range cuff accuracy.",
+    "pros": [
+      "True one-button operation with zero app pairing or account headaches",
+      "Compact, lightweight frame travels well alongside its 9\"–17\" wide cuff",
+      "ValidateBP.org listed with irregular heartbeat alert indicator"
+    ],
+    "cons": [
+      "No Bluetooth sync and stores only the last 14 readings onboard",
+      "Uses 4 AA batteries (AC power adapter not included in box)"
+    ]
+  },
+  {
+    "id": "welch-allyn-home-1700",
+    "name": "Welch Allyn Home 1700 Series Blood Pressure Monitor",
+    "shortName": "Welch Allyn Home 1700",
+    "bestFor": "Fast, Gentle SureBP Inflation",
+    "minArmIn": 8.7,
+    "maxArmIn": 16.5,
+    "cuffRangeLabel": "8.7\"–16.5\" (22–42 cm)",
+    "cuffType": "d-ring",
+    "cuffStyleLabel": "Wide-Range SureBP Soft Cuff",
+    "users": 1,
+    "memoryLabel": "1 Button · App Multi-Log",
+    "bluetooth": true,
+    "validateBp": true,
+    "display": "Clean Clinical LCD",
+    "isReplacementCuff": false,
+    "features": ["validated-simple", "bluetooth-caregiver", "one-piece-tubeless"],
+    "searchQuery": "Welch Allyn Home 1700 Series Blood Pressure Monitor",
+    "summary": "Engineered by the maker of doctor-office exam wall monitors, the Home 1700 uses SureBP technology to measure blood pressure during inflation rather than squeezing past systolic peak—cutting measurement time nearly in half with far less arm pinching.",
+    "pros": [
+      "SureBP measures on inflation for noticeably gentler, faster readings (~20 sec)",
+      "Starts at 8.7\" (22 cm), fitting slightly slimmer adult arms than 9\" cuffs",
+      "ValidateBP.org clinically validated with Bluetooth trend tracking"
+    ],
+    "cons": [
+      "Caps at 16.5\" (42 cm) — slightly narrower max reach than 17\" Omron cuffs",
+      "Single on-device profile without a dual-user physical switch"
+    ]
+  },
+  {
+    "id": "xl-cuff-42-52cm",
+    "name": "Extra-Large 16.5\"–20.5\" (42–52 cm) Replacement Upper-Arm Cuff",
+    "shortName": "Extra-Large 16.5\"–20.5\" Cuff",
+    "bestFor": "Extra-Large Arms Over 17\" (42–52 cm)",
+    "minArmIn": 16.5,
+    "maxArmIn": 20.5,
+    "cuffRangeLabel": "16.5\"–20.5\" (42–52 cm)",
+    "cuffType": "d-ring",
+    "cuffStyleLabel": "XL Wide D-Ring Replacement",
+    "users": 2,
+    "memoryLabel": "Replacement Cuff Only",
+    "bluetooth": false,
+    "validateBp": false,
+    "display": "Pairs with Compatible Monitor",
+    "isReplacementCuff": true,
+    "cuffSizeClass": "xl",
+    "features": ["validated-simple", "bluetooth-caregiver", "afib-irregular", "one-piece-tubeless"],
+    "searchQuery": "Extra Large Blood Pressure Replacement Cuff 16.5 to 20.5 inch 42 to 52 cm",
+    "summary": "Essential sizing upgrade whenever mid-upper arm circumference exceeds 16.5\"–17\" (42 cm). Includes multi-adapter air-tube connectors and an extra-wide internal bladder designed to satisfy the AHA 80% coverage rule and prevent +15 to +25 mmHg false hypertension spikes.",
+    "pros": [
+      "Eliminates painful pinching and +10 to +25 mmHg under-cuffing inflation errors",
+      "Wide 16.5\"–20.5\" (42–52 cm) span fits muscular or bariatric upper arms",
+      "Typically ships with multiple air-plug adapters for common home monitors"
+    ],
+    "cons": [
+      "Replacement cuff only — requires a compatible upper-arm monitor pump",
+      "Verify your monitor manufacturer supports an XL bladder without throwing an air-error code"
+    ]
+  },
+  {
+    "id": "omron-small-adult-cuff",
+    "name": "Omron Small Adult 7\"–9\" (17–22 cm) Replacement Cuff",
+    "shortName": "Omron Small 7\"–9\" Cuff",
+    "bestFor": "Petite Upper Arms (7\"–9\" / 17–22 cm)",
+    "minArmIn": 7.0,
+    "maxArmIn": 9.0,
+    "cuffRangeLabel": "7\"–9\" (17–22 cm)",
+    "cuffType": "d-ring",
+    "cuffStyleLabel": "Small Adult D-Ring OEM Cuff",
+    "users": 2,
+    "memoryLabel": "Replacement Cuff Only",
+    "bluetooth": false,
+    "validateBp": true,
+    "display": "Pairs with Omron Monitors",
+    "isReplacementCuff": true,
+    "cuffSizeClass": "small",
+    "features": ["validated-simple", "bluetooth-caregiver", "afib-irregular", "one-piece-tubeless"],
+    "searchQuery": "Omron Small Adult Blood Pressure Replacement Cuff 7 to 9 inch",
+    "summary": "Official Omron Small Adult D-ring cuff sized specifically for slim or petite adults measuring 7\" to 9\" (17–22 cm). Prevents the loose fabric bunching and −5 to −10 mmHg falsely low readings that happen when standard 9\"–17\" cuffs slip down narrow arms.",
+    "pros": [
+      "Proper narrow bladder geometry for petite arms 7\"–9\" (17–22 cm)",
+      "Prevents falsely low readings caused by oversized standard cuffs",
+      "Genuine OEM Omron connector plugs directly into compatible Omron series bases"
+    ],
+    "cons": [
+      "Replacement cuff only — monitor base must be purchased separately",
+      "Confirm your specific Omron model number accepts the small cuff air plug"
+    ]
+  }
+]
